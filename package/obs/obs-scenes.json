@@ -2,6 +2,7 @@
   "name": "ANZGAC Livestream (App)",
   "graphics": "Graphics",
   "stinger": { "file": "stinger\\Stinger - Beyond Sight (50fps, cut at 600ms).mov", "point": 600 },
+  "stinger2": { "file": "stinger\\Stinger 2 - Camp Reveal (30fps, cut at 600ms).mov", "point": 600 },
   "overlays": ["LT - Hymn Lyrics", "LT - Lower Third", "BIBLESHOW - NDI", "LT - Ticker", "LOGO - Bug"],
   "scenes": [
     { "name": "BLACK", "type": "colour", "color": "#000000" },
