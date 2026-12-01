@@ -1,0 +1,24 @@
+# backups the panel server keeps of saved data
+*.bak
+# guest names and speaker photos are entered per event on the PC running the panel
+Graphics/control/data/guests.json
+Graphics/images/speakers/*
+!Graphics/images/speakers/.gitkeep
+# Windows / editor clutter
+Thumbs.db
+desktop.ini
+# PowerPoint files added through the panel (per event)
+Graphics/presentations/*
+!Graphics/presentations/.gitkeep
+# music files added through the panel (per event, often copyrighted)
+Graphics/music/*
+!Graphics/music/.gitkeep
+# videos, recordings and highlights are large and per event
+Graphics/videos/*
+!Graphics/videos/.gitkeep
+Graphics/highlights/*
+!Graphics/highlights/.gitkeep
+Graphics/recordings/*
+!Graphics/recordings/.gitkeep
+Graphics/control/data/jobs/
+Graphics/control/data/recording.json

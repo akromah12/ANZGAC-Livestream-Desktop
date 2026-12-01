@@ -1,0 +1,30 @@
+{
+  "name": "ANZGAC Livestream (App)",
+  "graphics": "Graphics",
+  "stinger": { "file": "stinger\\Stinger - Beyond Sight (50fps, cut at 600ms).mov", "point": 600 },
+  "overlays": ["LT - Hymn Lyrics", "LT - Lower Third", "BIBLESHOW - NDI", "LT - Ticker", "LOGO - Bug"],
+  "scenes": [
+    { "name": "BLACK", "type": "colour", "color": "#000000" },
+    { "name": "CAM 1", "type": "camera" },
+    { "name": "BG - Beyond Sight", "type": "image", "file": "backgrounds\\BG - Beyond Sight.png" },
+    { "name": "BG - Camp Fire", "type": "image", "file": "backgrounds\\BG - Camp Fire.png" },
+    { "name": "BG - Golden Dawn", "type": "image", "file": "backgrounds\\BG - Golden Dawn.png" },
+    { "name": "BG - Scripture Forest", "type": "image", "file": "backgrounds\\BG - Scripture Forest.png" },
+    { "name": "BG - Prayer Night", "type": "image", "file": "backgrounds\\BG - Prayer Night.png" },
+    { "name": "BG - Lyrics Dark", "type": "image", "file": "backgrounds\\BG - Lyrics Dark.png" },
+    { "name": "BG - Offering Gold", "type": "image", "file": "backgrounds\\BG - Offering Gold.png" },
+    { "name": "BG - Clean Charcoal", "type": "image", "file": "backgrounds\\BG - Clean Charcoal.png" },
+    { "name": "LT - Lower Third", "type": "browser", "page": "LT - Speaker.html" },
+    { "name": "FS - A", "type": "browser", "page": "FS - Countdown.html" },
+    { "name": "FS - B", "type": "browser", "page": "FS - Welcome.html" },
+    { "name": "LOGO - Bug", "type": "browser", "page": "LOGO - Bug.html" },
+    { "name": "FRAME - Layout", "type": "browser", "page": "FRAME - Side by Side.html" },
+    { "name": "LYRICS - Hymn Full Screen", "type": "image", "file": "backgrounds\\BG - Hymn Lyrics.png" },
+    { "name": "LT - Hymn Lyrics", "type": "browser", "page": "LT - Hymn Lyrics.html" },
+    { "name": "FS - Hymn Lyrics", "type": "browser", "page": "FS - Hymn Lyrics.html" },
+    { "name": "BIBLESHOW - NDI", "type": "ndi", "source": "JOSH-PC (BibleShowNDI)" },
+    { "name": "LT - Ticker", "type": "browser", "page": "LT - Ticker.html", "query": "mode=scroll&speed=normal" },
+    { "name": "LAYOUT", "type": "colour", "color": "#000000" },
+    { "name": "MUSIC", "type": "list" }
+  ]
+}
