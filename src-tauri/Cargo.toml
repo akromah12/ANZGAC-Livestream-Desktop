@@ -1,6 +1,6 @@
 [package]
 name = "anzgac-livestream"
-version = "1.0.3"
+version = "1.0.4"
 description = "ANZGAC Camp Meeting livestream graphics Control Panel (desktop app for Windows and Mac)"
 edition = "2021"
 
