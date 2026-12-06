@@ -62,7 +62,7 @@ input:focus, textarea:focus, select:focus { outline:none; border-color:var(--ora
 </main>
 <script>
 // BASE = this page's real file location. vMix always loads graphics straight from the files (BASE),
-// even when this panel is opened through "Start Control Panel" (http://127.0.0.1:8091), because
+// even when this panel is opened through the desktop app's server (http://127.0.0.1:<port>), because
 // vMix 29 refuses commands from pages opened as files ("Browser script access not permitted").
 // PV = where this browser can preview the graphics (same place the page came from).
 let BASE = location.href;
@@ -353,7 +353,7 @@ async function ping() {
   } catch (e) { bad('vMix not reachable'); }
 }
 $('#host').value = store.get('host', '127.0.0.1:8088'); $('#host').onchange = () => { store.set('host', $('#host').value); ping(); };
-if (!SERVED) document.body.insertAdjacentHTML('afterbegin', '<div style="background:#b3261e;color:#fff;padding:12px 18px;font:600 15px Montserrat,Segoe UI,sans-serif">This panel was opened as a file, so vMix will ignore its buttons. Close this tab and open it with <b>Start Control Panel</b> (in the Graphics folder or on the desktop).</div>');
+if (!SERVED) document.body.insertAdjacentHTML('afterbegin', '<div style="background:#b3261e;color:#fff;padding:12px 18px;font:600 15px Montserrat,Segoe UI,sans-serif">This panel was opened as a file, so vMix will ignore its buttons. Close this tab and open the <b>Livestream desktop app</b> instead.</div>');
 (async () => {
   if (SERVED) { try { const r = await fetch('/__base', { cache: 'no-store' }); if (r.ok) { BASE = (await r.text()).trim(); OV = new URL('../overlays/', BASE); } } catch (e) {} }
   setInterval(ping, 5000); ping();
