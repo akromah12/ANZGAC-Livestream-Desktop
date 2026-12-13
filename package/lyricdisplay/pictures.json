@@ -1,5 +1,8 @@
 {
-  "ANZGAC-Projection-BeyondSight.png": "Graphics/backgrounds/branded/BG - Beyond Sight (with logo).png",
-  "ANZGAC-Projection-Forest.png": "Graphics/backgrounds/branded/BG - Scripture Forest (with logo).png",
-  "ANZGAC-Projection-Music.png": "Graphics/backgrounds/BG - Hymn Lyrics TV.png"
+    "ANZGAC-Projection-BeyondSight.png":  "Graphics/backgrounds/branded/BG - Beyond Sight (with logo).png",
+    "ANZGAC-Projection-Forest.png":  "Graphics/backgrounds/branded/BG - Scripture Forest (with logo).png",
+    "ANZGAC-Projection-Music.png":  "Graphics/backgrounds/BG - Hymn Lyrics TV.png",
+    "ANZGAC-Live-FullScreen.png":  "lyricdisplay/live/ANZGAC-Live-FullScreen.png",
+    "ANZGAC-Live-HymnCard.png":  "lyricdisplay/live/ANZGAC-Live-HymnCard.png",
+    "ANZGAC-Live-LowerThird.png":  "lyricdisplay/live/ANZGAC-Live-LowerThird.png"
 }
