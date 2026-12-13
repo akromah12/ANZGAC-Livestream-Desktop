@@ -1253,5 +1253,79 @@
                                            "bg 3",
                                            "bg 4"
                                        ]
+                           },
+    "LOGO - Reveal":  {
+                          "input":  "GT Logo - Reveal",
+                          "text":  {
+                                       "org":  "ANZGAC",
+                                       "event":  "9th Annual Camp Meeting",
+                                       "tagline":  "Beyond Sight · 2026"
+                                   },
+                          "images":  {
+                                         "logo":  "logo/anzgac-flame.png"
+                                     },
+                          "fits":  {
+
+                                   },
+                          "bg":  "none",
+                          "bgs":  [
+                                      "bg"
+                                  ],
+                          "scene":  [
+                                        "shade"
+                                    ]
+                      },
+    "LOGO - Spin Loop":  {
+                             "input":  "GT Logo - Spin Loop",
+                             "text":  {
+                                          "line1":  "ANZGAC Camp Meeting 2026",
+                                          "line2":  "Beyond Sight: Discovering God Beyond the Visible"
+                                      },
+                             "images":  {
+                                            "logo":  "logo/anzgac-flame.png"
+                                        },
+                             "fits":  {
+
+                                      },
+                             "bg":  "Beyond Sight",
+                             "bgs":  [
+                                         "bg"
+                                     ]
+                         },
+    "LOGO - Camp Reveal":  {
+                               "input":  "GT Logo - Camp Reveal",
+                               "text":  {
+
+                                        },
+                               "images":  {
+
+                                          },
+                               "fits":  {
+
+                                        },
+                               "bg":  "none",
+                               "bgs":  [
+                                           "bg"
+                                       ],
+                               "scene":  [
+                                             "shade"
+                                         ]
+                           },
+    "BG - Branded Still":  {
+                               "input":  "GT BG - Branded Still",
+                               "text":  {
+                                            "org":  "ANZGAC",
+                                            "event":  "9th Annual Camp Meeting · 2026"
+                                        },
+                               "images":  {
+                                              "logo":  "logo/anzgac-flame.png"
+                                          },
+                               "fits":  {
+
+                                        },
+                               "bg":  "Scripture Forest",
+                               "bgs":  [
+                                           "bg"
+                                       ]
                            }
 }
