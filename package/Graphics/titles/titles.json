@@ -259,5 +259,999 @@
                                                      "max":  1420
                                                  }
                                   }
-                     }
+                     },
+    "FS - Welcome":  {
+                         "input":  "GT FS - Welcome",
+                         "text":  {
+                                      "kicker":  "Welcome to",
+                                      "headline":  "Camp Meeting 2026",
+                                      "line":  "Beyond Sight: Discovering God Beyond the Visible",
+                                      "detail":  "9th Annual ANZGAC Camp Meeting",
+                                      "left":  "We are glad you are here",
+                                      "right":  "2 Corinthians 4:18",
+                                      "org":  "ANZGAC",
+                                      "event":  "9th Annual Camp Meeting · 2026"
+                                  },
+                         "images":  {
+                                        "logo":  "logo/anzgac-flame.png"
+                                    },
+                         "fits":  {
+
+                                  },
+                         "bg":  "Beyond Sight",
+                         "bgs":  [
+                                     "bg"
+                                 ],
+                         "limit":  {
+                                       "kicker":  {
+                                                      "weight":  700,
+                                                      "size":  22,
+                                                      "upper":  true,
+                                                      "max":  2652
+                                                  },
+                                       "headline":  {
+                                                        "weight":  800,
+                                                        "size":  104,
+                                                        "upper":  false,
+                                                        "max":  2652
+                                                    },
+                                       "line":  {
+                                                    "weight":  600,
+                                                    "size":  40,
+                                                    "upper":  false,
+                                                    "max":  2652
+                                                },
+                                       "detail":  {
+                                                      "weight":  600,
+                                                      "size":  24,
+                                                      "upper":  true,
+                                                      "max":  2652
+                                                  }
+                                   }
+                     },
+    "FS - Sermon":  {
+                        "input":  "GT FS - Sermon",
+                        "text":  {
+                                     "kicker":  "Today\u0027s Message",
+                                     "sermon":  "Faith That Endures",
+                                     "speaker":  "Pastor Kwame Mensah",
+                                     "text":  "Hebrews 11:1–6",
+                                     "org":  "ANZGAC",
+                                     "event":  "9th Annual Camp Meeting · 2026"
+                                 },
+                        "images":  {
+                                       "logo":  "logo/anzgac-flame.png"
+                                   },
+                        "fits":  {
+
+                                 },
+                        "bg":  "Beyond Sight",
+                        "bgs":  [
+                                    "bg"
+                                ],
+                        "limit":  {
+                                      "kicker":  {
+                                                     "weight":  700,
+                                                     "size":  22,
+                                                     "upper":  true,
+                                                     "max":  2652
+                                                 },
+                                      "sermon":  {
+                                                     "weight":  800,
+                                                     "size":  104,
+                                                     "upper":  false,
+                                                     "max":  2652
+                                                 },
+                                      "speaker":  {
+                                                      "weight":  600,
+                                                      "size":  40,
+                                                      "upper":  false,
+                                                      "max":  2652
+                                                  },
+                                      "text":  {
+                                                   "weight":  600,
+                                                   "size":  24,
+                                                   "upper":  true,
+                                                   "max":  2652
+                                               }
+                                  }
+                    },
+    "FS - Thank You":  {
+                           "input":  "GT FS - Thank You",
+                           "text":  {
+                                        "kicker":  "Thank you for worshipping with us",
+                                        "headline":  "God Bless You",
+                                        "line":  "Join us for the next session · 9th Annual Camp Meeting 2026",
+                                        "detail":  "Like · Subscribe · Share",
+                                        "left":  "ANZGAC Camp Meeting 2026",
+                                        "right":  "Beyond Sight",
+                                        "org":  "ANZGAC",
+                                        "event":  "9th Annual Camp Meeting · 2026"
+                                    },
+                           "images":  {
+                                          "logo":  "logo/anzgac-flame.png"
+                                      },
+                           "fits":  {
+
+                                    },
+                           "bg":  "Golden Dawn",
+                           "bgs":  [
+                                       "bg"
+                                   ],
+                           "limit":  {
+                                         "kicker":  {
+                                                        "weight":  700,
+                                                        "size":  22,
+                                                        "upper":  true,
+                                                        "max":  2652
+                                                    },
+                                         "headline":  {
+                                                          "weight":  800,
+                                                          "size":  104,
+                                                          "upper":  false,
+                                                          "max":  2652
+                                                      },
+                                         "line":  {
+                                                      "weight":  600,
+                                                      "size":  40,
+                                                      "upper":  false,
+                                                      "max":  2652
+                                                  },
+                                         "detail":  {
+                                                        "weight":  600,
+                                                        "size":  24,
+                                                        "upper":  true,
+                                                        "max":  2652
+                                                    }
+                                     }
+                       },
+    "FS - Prayer":  {
+                        "input":  "GT FS - Prayer",
+                        "text":  {
+                                     "kicker":  "Pastoral Prayer",
+                                     "headline":  "Let Us Pray",
+                                     "line":  "“Casting all your care upon him; for he careth for you.” — 1 Peter 5:7",
+                                     "org":  "ANZGAC",
+                                     "event":  "9th Annual Camp Meeting · 2026"
+                                 },
+                        "images":  {
+                                       "logo":  "logo/anzgac-flame.png"
+                                   },
+                        "fits":  {
+
+                                 },
+                        "bg":  "Prayer Night",
+                        "bgs":  [
+                                    "bg"
+                                ],
+                        "limit":  {
+                                      "kicker":  {
+                                                     "weight":  700,
+                                                     "size":  22,
+                                                     "upper":  true,
+                                                     "max":  2652
+                                                 },
+                                      "headline":  {
+                                                       "weight":  300,
+                                                       "size":  104,
+                                                       "upper":  false,
+                                                       "max":  2652
+                                                   }
+                                  }
+                    },
+    "FS - Be Right Back":  {
+                               "input":  "GT FS - Be Right Back",
+                               "text":  {
+                                            "kicker":  "Please stay with us",
+                                            "headline":  "We\u0027ll Be Right Back",
+                                            "line":  "Our livestream will continue shortly",
+                                            "org":  "ANZGAC",
+                                            "event":  "9th Annual Camp Meeting · 2026"
+                                        },
+                               "images":  {
+                                              "logo":  "logo/anzgac-flame.png"
+                                          },
+                               "fits":  {
+
+                                        },
+                               "bg":  "Camp Fire",
+                               "bgs":  [
+                                           "bg"
+                                       ],
+                               "limit":  {
+                                             "kicker":  {
+                                                            "weight":  700,
+                                                            "size":  22,
+                                                            "upper":  true,
+                                                            "max":  2652
+                                                        },
+                                             "headline":  {
+                                                              "weight":  800,
+                                                              "size":  104,
+                                                              "upper":  false,
+                                                              "max":  2652
+                                                          },
+                                             "line":  {
+                                                          "weight":  600,
+                                                          "size":  40,
+                                                          "upper":  false,
+                                                          "max":  2652
+                                                      }
+                                         }
+                           },
+    "FS - Bible Verse":  {
+                             "input":  "GT FS - Bible Verse",
+                             "text":  {
+                                          "ref":  "Psalm 46:10",
+                                          "text":  "Be still, and know that I am God: I will be exalted among the heathen, I will be exalted in the earth.",
+                                          "version":  "King James Version",
+                                          "org":  "ANZGAC",
+                                          "event":  "9th Annual Camp Meeting · 2026"
+                                      },
+                             "images":  {
+                                            "logo":  "logo/anzgac-flame.png"
+                                        },
+                             "fits":  {
+
+                                      },
+                             "variants":  [
+                                              "short",
+                                              "medium",
+                                              "long"
+                                          ],
+                             "bg":  "Scripture Forest",
+                             "bgs":  [
+                                         "bg"
+                                     ]
+                         },
+    "FS - Countdown":  {
+                           "input":  "GT FS - Countdown",
+                           "text":  {
+                                        "kicker":  "Livestream begins in",
+                                        "service":  "Camp Meeting 2026",
+                                        "detail":  "Welcome · Grab your Bible and join us",
+                                        "left":  "ANZGAC Camp Meeting 2026",
+                                        "right":  "Beyond Sight",
+                                        "org":  "ANZGAC",
+                                        "event":  "9th Annual Camp Meeting · 2026"
+                                    },
+                           "images":  {
+                                          "logo":  "logo/anzgac-flame.png"
+                                      },
+                           "fits":  {
+
+                                    },
+                           "bg":  "Golden Dawn",
+                           "bgs":  [
+                                       "bg"
+                                   ],
+                           "limit":  {
+                                         "kicker":  {
+                                                        "weight":  700,
+                                                        "size":  22,
+                                                        "upper":  true,
+                                                        "max":  2652
+                                                    },
+                                         "service":  {
+                                                         "weight":  600,
+                                                         "size":  40,
+                                                         "upper":  false,
+                                                         "max":  2652
+                                                     },
+                                         "detail":  {
+                                                        "weight":  600,
+                                                        "size":  24,
+                                                        "upper":  true,
+                                                        "max":  2652
+                                                    }
+                                     }
+                       },
+    "FS - Offering":  {
+                          "input":  "GT FS - Offering",
+                          "text":  {
+                                       "lacct":  "Account Name",
+                                       "lbsb":  "BSB",
+                                       "laccno":  "Account No.",
+                                       "lref":  "Reference",
+                                       "kicker":  "Returning to God",
+                                       "headline":  "Tithes \u0026 Offerings",
+                                       "quote":  "“God loveth a cheerful giver.”",
+                                       "qref":  "2 Corinthians 9:7",
+                                       "acct":  "ANZGAC",
+                                       "bsb":  "(enter BSB)",
+                                       "accno":  "(enter account no.)",
+                                       "ref":  "Tithe / Offering",
+                                       "qrtext":  "Scan to give",
+                                       "qrsub":  "Online giving",
+                                       "org":  "ANZGAC",
+                                       "event":  "9th Annual Camp Meeting · 2026"
+                                   },
+                          "images":  {
+                                         "logo":  "logo/anzgac-flame.png",
+                                         "qr":  ""
+                                     },
+                          "fits":  {
+
+                                   },
+                          "variants":  [
+                                           "plain",
+                                           "qr"
+                                       ],
+                          "bg":  "Offering Gold",
+                          "bgs":  [
+                                      "bg"
+                                  ],
+                          "limit":  {
+                                        "kicker":  {
+                                                       "weight":  700,
+                                                       "size":  22,
+                                                       "upper":  true,
+                                                       "max":  2652
+                                                   },
+                                        "headline":  {
+                                                         "weight":  800,
+                                                         "size":  104,
+                                                         "upper":  false,
+                                                         "max":  2652
+                                                     },
+                                        "qref":  {
+                                                     "weight":  600,
+                                                     "size":  22,
+                                                     "upper":  true,
+                                                     "max":  2652
+                                                 }
+                                    }
+                      },
+    "FS - Announcement":  {
+                              "input":  "GT FS - Announcement",
+                              "text":  {
+                                           "kicker":  "Announcement",
+                                           "headline":  "Youth Camp 2027",
+                                           "body":  "Join us for four days of worship, friendship and adventure. Registration is now open for all young people aged 12–25.",
+                                           "date":  "Jan 14–17",
+                                           "place":  "Camp Howqua, VIC",
+                                           "org":  "ANZGAC",
+                                           "event":  "9th Annual Camp Meeting · 2026"
+                                       },
+                              "images":  {
+                                             "logo":  "logo/anzgac-flame.png"
+                                         },
+                              "fits":  {
+
+                                       },
+                              "bg":  "Clean Charcoal",
+                              "bgs":  [
+                                          "bg"
+                                      ],
+                              "join":  {
+                                           "when":  [
+                                                        "date",
+                                                        "place"
+                                                    ]
+                                       },
+                              "limit":  {
+                                            "headline":  {
+                                                             "weight":  800,
+                                                             "size":  92,
+                                                             "upper":  false,
+                                                             "max":  2600
+                                                         },
+                                            "when":  {
+                                                         "weight":  700,
+                                                         "size":  26,
+                                                         "upper":  true,
+                                                         "max":  1500
+                                                     }
+                                        }
+                          },
+    "FS - After Stream":  {
+                              "input":  "GT FS - After Stream",
+                              "text":  {
+                                           "kicker":  "Thank you for watching",
+                                           "headline":  "See You Next Session",
+                                           "line":  "Beyond Sight: Discovering God Beyond the Visible",
+                                           "nextlabel":  "Next session",
+                                           "next":  "Evening Worship",
+                                           "when":  "Today · 7:00 pm",
+                                           "follow":  "Follow",
+                                           "handle":  "ANZGAC on YouTube \u0026 Facebook",
+                                           "end":  "The livestream has ended"
+                                       },
+                              "images":  {
+
+                                         },
+                              "fits":  {
+
+                                       },
+                              "bg":  "Beyond Sight",
+                              "bgs":  [
+                                          "bg"
+                                      ],
+                              "join":  {
+                                           "social":  [
+                                                          "follow",
+                                                          "handle"
+                                                      ]
+                                       }
+                          },
+    "FS - Image":  {
+                       "input":  "GT FS - Image",
+                       "text":  {
+                                    "caption":  "",
+                                    "org":  "ANZGAC",
+                                    "event":  "9th Annual Camp Meeting · 2026"
+                                },
+                       "images":  {
+                                      "logo":  "logo/anzgac-flame.png",
+                                      "img":  ""
+                                  },
+                       "fits":  {
+
+                                },
+                       "variants":  [
+                                        "contain",
+                                        "caption",
+                                        "cover"
+                                    ],
+                       "bg":  "Clean Charcoal",
+                       "bgs":  [
+                                   "bg"
+                               ],
+                       "limit":  {
+                                     "caption":  {
+                                                     "weight":  700,
+                                                     "size":  44,
+                                                     "upper":  false,
+                                                     "max":  2600
+                                                 }
+                                 }
+                   },
+    "FS - Hymn Lyrics":  {
+                             "input":  "GT FS - Hymn Lyrics",
+                             "text":  {
+                                          "left":  "ANZGAC Camp Meeting 2026",
+                                          "right":  "Beyond Sight"
+                                      },
+                             "images":  {
+
+                                        },
+                             "fits":  {
+
+                                      },
+                             "bg":  "Scripture Forest",
+                             "bgs":  [
+                                         "bg"
+                                     ]
+                         },
+    "LT - Hymn Lyrics":  {
+                             "input":  "GT - Hymn Lyrics",
+                             "text":  {
+
+                                      },
+                             "images":  {
+
+                                        },
+                             "fits":  {
+
+                                      }
+                         },
+    "FRAME - Lyrics Band":  {
+                                "input":  "GT Frame - Lyrics Band",
+                                "text":  {
+
+                                         },
+                                "images":  {
+
+                                           },
+                                "fits":  {
+
+                                         }
+                            },
+    "BIBLESHOW - Lower Third":  {
+                                    "input":  "GT - BibleShow",
+                                    "text":  {
+                                                 "ref":  "",
+                                                 "version":  "",
+                                                 "text":  ""
+                                             },
+                                    "images":  {
+                                                   "icon":  "images/bible.png"
+                                               },
+                                    "fits":  {
+
+                                             }
+                                },
+    "BIBLESHOW - NDI":  {
+                            "input":  "GT FS - BibleShow",
+                            "text":  {
+                                         "org":  "ANZGAC",
+                                         "event":  "9th Annual Camp Meeting · 2026"
+                                     },
+                            "images":  {
+                                           "logo":  "logo/anzgac-flame.png"
+                                       },
+                            "fits":  {
+
+                                     },
+                            "bg":  "Scripture Forest",
+                            "bgs":  [
+                                        "bg"
+                                    ]
+                        },
+    "LT - Ticker":  {
+                        "input":  "GT - Ticker",
+                        "text":  {
+                                     "label":  "Announcements",
+                                     "items":  "Welcome to the 9th Annual ANZGAC Camp Meeting 2026\nTheme: Beyond Sight — Discovering God Beyond the Visible\nLunch is served in the dining hall after the morning session\nFollow ANZGAC on YouTube and Facebook"
+                                 },
+                        "images":  {
+                                       "logo":  "logo/anzgac-flame.png"
+                                   },
+                        "fits":  {
+
+                                 },
+                        "variants":  [
+                                         "bottom normal",
+                                         "bottom slow",
+                                         "bottom fast",
+                                         "top normal",
+                                         "top slow",
+                                         "top fast"
+                                     ]
+                    },
+    "LT - Custom":  {
+                        "input":  "GT - Custom",
+                        "text":  {
+                                     "label":  "-",
+                                     "line1":  "Your headline here",
+                                     "line2":  "Second line",
+                                     "chiptext":  "CM"
+                                 },
+                        "images":  {
+                                       "logo":  "logo/anzgac-flame.png",
+                                       "camp":  "logo/camp-meeting.png",
+                                       "photo":  "images/speaker-placeholder.png"
+                                   },
+                        "fits":  {
+                                     "forest m":  {
+                                                      "label":  {
+                                                                    "weight":  700,
+                                                                    "size":  17,
+                                                                    "upper":  true,
+                                                                    "max":  1472
+                                                                },
+                                                      "line1":  {
+                                                                    "weight":  800,
+                                                                    "size":  46,
+                                                                    "upper":  false,
+                                                                    "max":  1472
+                                                                },
+                                                      "line2":  {
+                                                                    "weight":  600,
+                                                                    "size":  22,
+                                                                    "upper":  true,
+                                                                    "max":  1472
+                                                                }
+                                                  },
+                                     "forest s":  {
+                                                      "label":  {
+                                                                    "weight":  700,
+                                                                    "size":  17,
+                                                                    "upper":  true,
+                                                                    "max":  1472
+                                                                },
+                                                      "line1":  {
+                                                                    "weight":  800,
+                                                                    "size":  36,
+                                                                    "upper":  false,
+                                                                    "max":  1472
+                                                                },
+                                                      "line2":  {
+                                                                    "weight":  600,
+                                                                    "size":  18,
+                                                                    "upper":  true,
+                                                                    "max":  1472
+                                                                }
+                                                  },
+                                     "forest l":  {
+                                                      "label":  {
+                                                                    "weight":  700,
+                                                                    "size":  17,
+                                                                    "upper":  true,
+                                                                    "max":  1472
+                                                                },
+                                                      "line1":  {
+                                                                    "weight":  800,
+                                                                    "size":  58,
+                                                                    "upper":  false,
+                                                                    "max":  1472
+                                                                },
+                                                      "line2":  {
+                                                                    "weight":  600,
+                                                                    "size":  26,
+                                                                    "upper":  true,
+                                                                    "max":  1472
+                                                                }
+                                                  },
+                                     "gold m":  {
+                                                    "label":  {
+                                                                  "weight":  700,
+                                                                  "size":  17,
+                                                                  "upper":  true,
+                                                                  "max":  1472
+                                                              },
+                                                    "line1":  {
+                                                                  "weight":  800,
+                                                                  "size":  46,
+                                                                  "upper":  false,
+                                                                  "max":  1472
+                                                              },
+                                                    "line2":  {
+                                                                  "weight":  600,
+                                                                  "size":  22,
+                                                                  "upper":  true,
+                                                                  "max":  1472
+                                                              }
+                                                },
+                                     "gold s":  {
+                                                    "label":  {
+                                                                  "weight":  700,
+                                                                  "size":  17,
+                                                                  "upper":  true,
+                                                                  "max":  1472
+                                                              },
+                                                    "line1":  {
+                                                                  "weight":  800,
+                                                                  "size":  36,
+                                                                  "upper":  false,
+                                                                  "max":  1472
+                                                              },
+                                                    "line2":  {
+                                                                  "weight":  600,
+                                                                  "size":  18,
+                                                                  "upper":  true,
+                                                                  "max":  1472
+                                                              }
+                                                },
+                                     "gold l":  {
+                                                    "label":  {
+                                                                  "weight":  700,
+                                                                  "size":  17,
+                                                                  "upper":  true,
+                                                                  "max":  1472
+                                                              },
+                                                    "line1":  {
+                                                                  "weight":  800,
+                                                                  "size":  58,
+                                                                  "upper":  false,
+                                                                  "max":  1472
+                                                              },
+                                                    "line2":  {
+                                                                  "weight":  600,
+                                                                  "size":  26,
+                                                                  "upper":  true,
+                                                                  "max":  1472
+                                                              }
+                                                },
+                                     "light m":  {
+                                                     "label":  {
+                                                                   "weight":  700,
+                                                                   "size":  17,
+                                                                   "upper":  true,
+                                                                   "max":  1472
+                                                               },
+                                                     "line1":  {
+                                                                   "weight":  800,
+                                                                   "size":  46,
+                                                                   "upper":  false,
+                                                                   "max":  1472
+                                                               },
+                                                     "line2":  {
+                                                                   "weight":  600,
+                                                                   "size":  22,
+                                                                   "upper":  true,
+                                                                   "max":  1472
+                                                               }
+                                                 },
+                                     "light s":  {
+                                                     "label":  {
+                                                                   "weight":  700,
+                                                                   "size":  17,
+                                                                   "upper":  true,
+                                                                   "max":  1472
+                                                               },
+                                                     "line1":  {
+                                                                   "weight":  800,
+                                                                   "size":  36,
+                                                                   "upper":  false,
+                                                                   "max":  1472
+                                                               },
+                                                     "line2":  {
+                                                                   "weight":  600,
+                                                                   "size":  18,
+                                                                   "upper":  true,
+                                                                   "max":  1472
+                                                               }
+                                                 },
+                                     "light l":  {
+                                                     "label":  {
+                                                                   "weight":  700,
+                                                                   "size":  17,
+                                                                   "upper":  true,
+                                                                   "max":  1472
+                                                               },
+                                                     "line1":  {
+                                                                   "weight":  800,
+                                                                   "size":  58,
+                                                                   "upper":  false,
+                                                                   "max":  1472
+                                                               },
+                                                     "line2":  {
+                                                                   "weight":  600,
+                                                                   "size":  26,
+                                                                   "upper":  true,
+                                                                   "max":  1472
+                                                               }
+                                                 },
+                                     "clear m":  {
+                                                     "label":  {
+                                                                   "weight":  700,
+                                                                   "size":  17,
+                                                                   "upper":  true,
+                                                                   "max":  1472
+                                                               },
+                                                     "line1":  {
+                                                                   "weight":  800,
+                                                                   "size":  46,
+                                                                   "upper":  false,
+                                                                   "max":  1472
+                                                               },
+                                                     "line2":  {
+                                                                   "weight":  600,
+                                                                   "size":  22,
+                                                                   "upper":  true,
+                                                                   "max":  1472
+                                                               }
+                                                 },
+                                     "clear s":  {
+                                                     "label":  {
+                                                                   "weight":  700,
+                                                                   "size":  17,
+                                                                   "upper":  true,
+                                                                   "max":  1472
+                                                               },
+                                                     "line1":  {
+                                                                   "weight":  800,
+                                                                   "size":  36,
+                                                                   "upper":  false,
+                                                                   "max":  1472
+                                                               },
+                                                     "line2":  {
+                                                                   "weight":  600,
+                                                                   "size":  18,
+                                                                   "upper":  true,
+                                                                   "max":  1472
+                                                               }
+                                                 },
+                                     "clear l":  {
+                                                     "label":  {
+                                                                   "weight":  700,
+                                                                   "size":  17,
+                                                                   "upper":  true,
+                                                                   "max":  1472
+                                                               },
+                                                     "line1":  {
+                                                                   "weight":  800,
+                                                                   "size":  58,
+                                                                   "upper":  false,
+                                                                   "max":  1472
+                                                               },
+                                                     "line2":  {
+                                                                   "weight":  600,
+                                                                   "size":  26,
+                                                                   "upper":  true,
+                                                                   "max":  1472
+                                                               }
+                                                 }
+                                 },
+                        "variants":  [
+                                         "forest m",
+                                         "forest s",
+                                         "forest l",
+                                         "gold m",
+                                         "gold s",
+                                         "gold l",
+                                         "light m",
+                                         "light s",
+                                         "light l",
+                                         "clear m",
+                                         "clear s",
+                                         "clear l"
+                                     ],
+                        "zooms":  {
+                                      "photo":  [
+                                                    100,
+                                                    115,
+                                                    135,
+                                                    155,
+                                                    180
+                                                ]
+                                  }
+                    },
+    "LOGO - Bug":  {
+                       "input":  "GT Logo - Bug",
+                       "text":  {
+                                    "tag":  "ANZGAC",
+                                    "sub":  "Camp Meeting 2026"
+                                },
+                       "images":  {
+                                      "logo":  "logo/anzgac-flame.png"
+                                  },
+                       "fits":  {
+
+                                },
+                       "variants":  [
+                                        "tr",
+                                        "tl",
+                                        "br",
+                                        "bl"
+                                    ]
+                   },
+    "LOGO - Camp Bug":  {
+                            "input":  "GT Logo - Camp Bug",
+                            "text":  {
+                                         "tag":  "-"
+                                     },
+                            "images":  {
+
+                                       },
+                            "fits":  {
+
+                                     },
+                            "variants":  [
+                                             "tr",
+                                             "tl",
+                                             "br",
+                                             "bl"
+                                         ]
+                        },
+    "LOGO - Camp Meeting":  {
+                                "input":  "GT Logo - Camp Meeting",
+                                "text":  {
+                                             "line":  "-"
+                                         },
+                                "images":  {
+
+                                           },
+                                "fits":  {
+
+                                         },
+                                "variants":  [
+                                                 "anzgac",
+                                                 "camp"
+                                             ],
+                                "bg":  "Beyond Sight",
+                                "bgs":  [
+                                            "bg"
+                                        ],
+                                "scene":  [
+                                              "shade"
+                                          ]
+                            },
+    "FRAME - Side by Side":  {
+                                 "input":  "GT Frame - Side by Side",
+                                 "text":  {
+                                              "left":  "Pulpit",
+                                              "right":  "Congregation",
+                                              "title":  "Camp Meeting 2026",
+                                              "org":  "ANZGAC",
+                                              "event":  "9th Annual Camp Meeting · 2026"
+                                          },
+                                 "images":  {
+                                                "logo":  "logo/anzgac-flame.png"
+                                            },
+                                 "fits":  {
+
+                                          },
+                                 "bg":  "Clean Charcoal",
+                                 "bgs":  [
+                                             "bg",
+                                             "bg 2",
+                                             "bg 3",
+                                             "bg 4",
+                                             "bg 5"
+                                         ]
+                             },
+    "FRAME - Preacher + Presentation":  {
+                                            "input":  "GT Frame - Preacher + Presentation",
+                                            "text":  {
+                                                         "msglabel":  "Today\u0027s Message",
+                                                         "label":  "Speaker",
+                                                         "speaker":  "Pastor Kwame Mensah",
+                                                         "sermon":  "Faith That Endures",
+                                                         "note":  "ANZGAC Camp Meeting 2026 · Livestream",
+                                                         "org":  "ANZGAC",
+                                                         "event":  "9th Annual Camp Meeting · 2026"
+                                                     },
+                                            "images":  {
+                                                           "logo":  "logo/anzgac-flame.png"
+                                                       },
+                                            "fits":  {
+
+                                                     },
+                                            "bg":  "Clean Charcoal",
+                                            "bgs":  [
+                                                        "bg",
+                                                        "bg 2",
+                                                        "bg 3",
+                                                        "bg 4",
+                                                        "bg 5",
+                                                        "bg 6",
+                                                        "bg 7"
+                                                    ]
+                                        },
+    "FRAME - Highlights":  {
+                               "input":  "GT Frame - Highlights",
+                               "text":  {
+                                            "kicker":  "Highlights",
+                                            "title":  "Camp Meeting Highlights",
+                                            "desc":  "-",
+                                            "date":  "-",
+                                            "foot":  "ANZGAC Camp Meeting 2026",
+                                            "org":  "ANZGAC",
+                                            "event":  "9th Annual Camp Meeting · 2026"
+                                        },
+                               "images":  {
+                                              "logo":  "logo/anzgac-flame.png"
+                                          },
+                               "fits":  {
+                                            "title":  {
+                                                          "title":  {
+                                                                        "weight":  800,
+                                                                        "size":  44,
+                                                                        "upper":  false,
+                                                                        "max":  1150
+                                                                    }
+                                                      },
+                                            "full":  {
+                                                         "title":  {
+                                                                       "weight":  800,
+                                                                       "size":  44,
+                                                                       "upper":  false,
+                                                                       "max":  1150
+                                                                   },
+                                                         "desc":  {
+                                                                      "weight":  500,
+                                                                      "size":  24,
+                                                                      "upper":  false,
+                                                                      "max":  1150
+                                                                  },
+                                                         "date":  {
+                                                                      "weight":  700,
+                                                                      "size":  16,
+                                                                      "upper":  true,
+                                                                      "max":  1150
+                                                                  }
+                                                     },
+                                            "none":  {
+
+                                                     },
+                                            "portrait":  {
+
+                                                         }
+                                        },
+                               "variants":  [
+                                                "title",
+                                                "full",
+                                                "none",
+                                                "portrait"
+                                            ],
+                               "bg":  "Camp Fire",
+                               "bgs":  [
+                                           "bg",
+                                           "bg 2",
+                                           "bg 3",
+                                           "bg 4"
+                                       ]
+                           }
 }
